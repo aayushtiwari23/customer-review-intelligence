@@ -1,0 +1,63 @@
+
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+MODEL EVALUATION REPORT
+==================================================
+
+MODEL:
+TF-IDF + Logistic Regression
+
+TRAINING RECORDS:
+455,424
+
+TESTING RECORDS:
+113,030
+
+TF-IDF SETTINGS:
+Maximum features: 100000
+N-gram range: (1, 2)
+Minimum document frequency: 2
+Maximum document frequency: 0.95
+Stop words: English
+Sublinear TF: True
+
+CLASSIFIER SETTINGS:
+Algorithm: Logistic Regression
+Class weight: Balanced
+Maximum iterations: 200
+Solver: lbfgs
+
+EVALUATION METRICS:
+Accuracy: 0.8393
+Macro F1-score: 0.6846
+Weighted F1-score: 0.8543
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+    Negative       0.70      0.77      0.73     16502
+     Neutral       0.32      0.53      0.40      8641
+    Positive       0.96      0.88      0.92     87887
+
+    accuracy                           0.84    113030
+   macro avg       0.66      0.73      0.68    113030
+weighted avg       0.88      0.84      0.85    113030
+
+
+CONFUSION MATRIX:
+Class order: ['Negative', 'Neutral', 'Positive']
+[[12680  2784  1038]
+ [ 2199  4610  1832]
+ [ 3159  7147 77581]]
+
+TRAINING AND EVALUATION TIME:
+203.33 seconds
+
+==================================================
+
+NOTE:
+Sentiment labels were derived from star ratings.
+Model performance measures agreement with these
+rating-derived labels, not independently verified
+human sentiment.
+
+==================================================

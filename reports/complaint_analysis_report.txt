@@ -1,0 +1,90 @@
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+CUSTOMER COMPLAINT AND TOPIC ANALYSIS
+============================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+Negative reviews analysed: 82,037
+Review selection: 1-star and 2-star ratings
+
+2. TOP COMPLAINT KEYWORDS
+----------------------------------------
+taste: 2241.12
+coffee: 1659.26
+flavor: 1627.51
+tea: 1233.06
+bad: 1117.89
+box: 1044.50
+tried: 1026.95
+dog: 1004.56
+disappointed: 987.03
+price: 979.14
+better: 973.44
+eat: 969.48
+tastes: 964.13
+love: 923.73
+first: 912.25
+money: 904.44
+try: 900.61
+order: 890.29
+bag: 868.07
+ordered: 865.69
+
+3. DISCOVERED COMPLAINT TOPICS
+----------------------------------------
+Topic 4
+Reviews: 20,416
+Share: 24.89%
+Keywords: box, order, ordered, price, received, bag, shipping, disappointed, store, stale
+
+Topic 1
+Reviews: 16,803
+Share: 20.48%
+Keywords: taste, flavor, chocolate, tastes, bad, tried, tasted, try, love, better
+
+Topic 7
+Reviews: 11,526
+Share: 14.05%
+Keywords: sugar, ingredients, free, corn, gluten, syrup, ingredient, gluten free, natural, products
+
+Topic 2
+Reviews: 9,102
+Share: 11.09%
+Keywords: coffee, cup, cups, weak, roast, cup coffee, bitter, keurig, blend, instant
+
+Topic 5
+Reviews: 7,509
+Share: 9.15%
+Keywords: dog, dogs, treats, china, treat, chicken, toy, chew, sick, dog treats
+
+Topic 8
+Reviews: 6,530
+Share: 7.96%
+Keywords: cat, cats, eat, eating, day, stuff, touch, diet, wellness, science
+
+Topic 3
+Reviews: 5,431
+Share: 6.62%
+Keywords: tea, green, green tea, teas, bags, stash, tea bags, chai, drink, flavor
+
+Topic 6
+Reviews: 4,720
+Share: 5.75%
+Keywords: money, waste, waste money, save, save money, worth, worth money, terrible, horrible, stuff
+
+4. BUSINESS INTERPRETATION
+----------------------------------------
+The topic modelling results identify recurring word patterns
+within low-rated customer reviews.
+
+These topics can help businesses investigate potential
+customer dissatisfaction areas and prioritise further review.
+
+IMPORTANT LIMITATIONS
+----------------------------------------
+1. Topics are machine-discovered word patterns, not verified
+   complaint categories.
+2. Negative ratings do not always mean a product defect.
+3. TF-IDF importance is not the same as complaint frequency.
+4. Topic names require manual interpretation and validation.
+5. The dataset contains historical reviews from 1999–2012.

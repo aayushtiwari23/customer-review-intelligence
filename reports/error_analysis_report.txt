@@ -1,0 +1,28 @@
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+MODEL ERROR ANALYSIS REPORT
+=======================================================
+
+Test records: 113,030
+Correct predictions: 94,871
+Incorrect predictions: 18,159
+Accuracy: 83.93%
+Error percentage: 16.07%
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+    Negative       0.70      0.77      0.73     16502
+     Neutral       0.32      0.53      0.40      8641
+    Positive       0.96      0.88      0.92     87887
+
+    accuracy                           0.84    113030
+   macro avg       0.66      0.73      0.68    113030
+weighted avg       0.88      0.84      0.85    113030
+
+CONFUSION MATRIX
+[[12680  2784  1038]
+ [ 2199  4610  1832]
+ [ 3159  7147 77581]]
+
+LIMITATION:
+Sentiment labels are derived from star ratings and are not independently human-verified sentiment annotations. Misclassifications may reflect both model errors and limitations in the rating-based labels.

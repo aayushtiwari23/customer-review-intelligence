@@ -1,0 +1,38 @@
+
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+TRAIN-TEST SPLIT REPORT
+==================================================
+
+Original processed records: 568,454
+
+Training records: 455,424
+Testing records: 113,030
+
+Training percentage: 80.12%
+Testing percentage: 19.88%
+
+Training sentiment distribution:
+Sentiment
+Positive    78.14
+Negative    14.39
+Neutral      7.47
+
+Testing sentiment distribution:
+Sentiment
+Positive    77.76
+Negative    14.60
+Neutral      7.64
+
+Identical review text overlap: 0
+
+Duplicate review ID overlap:
+0
+
+Validation:
+PASSED
+
+Random state: 42
+Split method: GroupShuffleSplit
+Grouping: Normalised ReviewText
+
+==================================================

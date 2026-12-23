@@ -1,0 +1,9 @@
+Review,PredictedSentiment,Confidence
+This product is absolutely wonderful. I love the taste and quality.,Positive,98.83
+The product was terrible. It arrived damaged and tasted awful.,Negative,98.71
+"The product is okay. Nothing special, but it is usable.",Neutral,95.46
+Excellent quality and fast delivery. I would definitely buy again.,Positive,99.68
+I was disappointed. The packaging was poor and the product was stale.,Negative,99.37
+It is an average product with acceptable quality.,Neutral,98.62
+Not worth the money. I would not recommend it.,Negative,93.33
+"Good product, but the price is a little high.",Neutral,67.77

@@ -1,0 +1,37 @@
+
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+DATA CLEANING REPORT
+============================================
+
+Original dataset records: 568,454
+
+Missing Text values: 0
+Missing Summary values: 27
+
+Invalid rating records: 0
+
+Records removed due to missing review text
+or invalid ratings: 0
+
+Cleaned records saved: 568,454
+
+Repeated review text:
+Preserved. No records were removed solely
+because their review text matched another review.
+
+Missing summaries:
+Replaced with empty strings. Review text
+was retained.
+
+Sentiment mapping:
+1-2 stars: Negative
+3 stars: Neutral
+4-5 stars: Positive
+
+Original dataset:
+Preserved without modification.
+
+Processed dataset:
+data/processed/cleaned_reviews.csv
+
+============================================

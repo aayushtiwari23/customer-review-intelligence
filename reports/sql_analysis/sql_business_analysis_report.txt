@@ -1,0 +1,444 @@
+CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=CUSTOMER REVIEW INTELLIGENCE SYSTEM
+SQL BUSINESS ANALYSIS REPORT
+=
+Total database records: 568,454
+Dataset: Amazon Fine Food Reviews
+Analysis: Seven SQL business queries
+
+=================================================================
+QUERY 1
+=================================================================
+
+Sentiment  TotalReviews  Percentage
+ Positive        443777       78.07
+ Negative         82037       14.43
+  Neutral         42640        7.50
+
+
+=================================================================
+QUERY 2
+=================================================================
+
+ ProductId  TotalReviews  AverageRating
+B007JFMH8M           913           4.58
+B0026RQTGE           632           4.59
+B002QWHJOU           632           4.59
+B002QWP89S           632           4.59
+B002QWP8H0           632           4.59
+B003B3OOPA           623           4.74
+B001EO5Q64           567           4.75
+B000VK8AVK           564           4.31
+B0013NUGDE           564           4.31
+B001RVFEP2           564           4.31
+
+
+=================================================================
+QUERY 3
+=================================================================
+
+ ProductId  TotalReviews  AverageRating
+B000ED9L9E           113           4.97
+B000O5DI1E           107           4.91
+B000NMJWZO           542           4.88
+B003QDRJXY           264           4.84
+B003KRHDMI           132           4.83
+B007R900WA           170           4.82
+B000GAT6NG           389           4.80
+B001E8DHPW           389           4.80
+B004EAGP74           389           4.80
+B000ET4SM8           176           4.80
+
+
+=================================================================
+QUERY 4
+=================================================================
+
+ ProductId  TotalReviews  NegativeReviews  NegativePercentage
+B006N3I69A           131              122               93.13
+B000X1Q1G8           184              141               76.63
+B0017M5V9A           104               55               52.88
+B001M08YZA           109               56               51.38
+B000EVQWKC           117               57               48.72
+B00507A02Q           126               60               47.62
+B003JA5KBW           139               65               46.76
+B007RTR9DS           186               83               44.62
+B004OAZ36I           286              122               42.66
+B0083T5TAQ           286              122               42.66
+
+
+=================================================================
+QUERY 5
+=================================================================
+
+ ProductId  TotalReviews  AverageRating  NegativeReviews  NegativePercentage
+B006N3I69A           131           1.34              122               93.13
+B000X1Q1G8           184           1.70              141               76.63
+B0017M5V9A           104           2.79               55               52.88
+B001M08YZA           109           2.83               56               51.38
+B000EVQWKC           117           2.88               57               48.72
+B00507A02Q           126           2.84               60               47.62
+B003JA5KBW           139           2.76               65               46.76
+B007RTR9DS           186           2.78               83               44.62
+B004OAZ36I           286           3.05              122               42.66
+B0083T5TAQ           286           3.05              122               42.66
+B004TJF3BE           251           3.14              107               42.63
+B005K4Q1RW           251           3.14              107               42.63
+B005K4Q1W2           251           3.14              107               42.63
+B009RB4GO4           251           3.14              107               42.63
+B004Q3LBTG           190           3.17               81               42.63
+B002DLXXHG           162           3.06               68               41.98
+B001D0IZ4O           111           3.10               46               41.44
+B002DHTWNO           172           3.13               70               40.70
+B00315WGNK           172           3.13               70               40.70
+B004JRXZKM           160           3.14               65               40.63
+B006Q820X0           252           3.10               98               38.89
+B000EML7DS           150           3.19               56               37.33
+B000IHJEDE           150           3.19               56               37.33
+B000IHNCQO           150           3.19               56               37.33
+B001HTJ2BQ           111           3.31               41               36.94
+B0010UOGWM           117           3.22               43               36.75
+B0013BTP9C           117           3.22               43               36.75
+B002AK88SY           117           3.22               43               36.75
+B002T0GXNC           117           3.22               43               36.75
+B002T0IHJ0           117           3.22               43               36.75
+B002T0IHPO           117           3.22               43               36.75
+B002T0KDNI           117           3.22               43               36.75
+B002T0NWKE           117           3.22               43               36.75
+B002T0NXK8           117           3.22               43               36.75
+B003561V40           117           3.22               43               36.75
+B003YV46WK           117           3.22               43               36.75
+B007RTR9G0           186           3.04               68               36.56
+B00271NNLI           102           3.22               37               36.27
+B0030VBRIU           157           3.43               55               35.03
+B0030VJ8YU           157           3.43               55               35.03
+B0030VJ97Q           157           3.43               55               35.03
+B0030VJ9K8           157           3.43               55               35.03
+B00141OU50           202           3.53               70               34.65
+B00141OX52           202           3.53               70               34.65
+B00141UC9I           202           3.53               70               34.65
+B00141WDXG           202           3.53               70               34.65
+B001AJ1ULS           202           3.53               70               34.65
+B000AQFQC6           119           3.24               41               34.45
+B000HJ7AIY           171           3.39               58               33.92
+B002CENRLG           104           3.51               35               33.65
+B000CRHQN0           137           3.53               46               33.58
+B0009YJ4CW           257           3.35               86               33.46
+B0012NUVN0           257           3.35               86               33.46
+B0012V1G0Y           257           3.35               86               33.46
+B0041NYV8E           452           3.14              146               32.30
+B002QGK2V8           165           3.45               52               31.52
+B000FI2VHM           165           3.27               51               30.91
+B000FI61OQ           165           3.27               51               30.91
+B004CLCEDE           324           3.51               98               30.25
+B000FFLHSY           159           3.56               48               30.19
+B000F6SNPS           143           3.69               43               30.07
+B000KV61FC           556           3.41              167               30.04
+B000KV7ZGQ           556           3.41              167               30.04
+B000084ETV           130           3.69               39               30.00
+B0009XQWDM           130           3.69               39               30.00
+B001D9JC0G           130           3.69               39               30.00
+B001DY6TWU           130           3.69               39               30.00
+B001QE7J2G           130           3.69               39               30.00
+B001QEEXCK           130           3.69               39               30.00
+B002ANA68G           130           3.69               39               30.00
+B0033HPPIO           159           3.57               47               29.56
+B007OXJK3Y           159           3.57               47               29.56
+B000E1VF86           110           3.51               32               29.09
+B000E1ZUQO           110           3.51               32               29.09
+B000E1ZUQY           110           3.51               32               29.09
+B000E243R0           110           3.51               32               29.09
+B000E243RA           110           3.51               32               29.09
+B0016PC4TS           210           3.39               61               29.05
+B006BXV176           104           3.15               30               28.85
+B002FJM9SU           120           3.68               34               28.33
+B000CNB4LE           456           3.67              129               28.29
+B003CIBPN8           456           3.67              129               28.29
+B004SRFYMK           456           3.67              129               28.29
+B004SRH2B6           456           3.67              129               28.29
+B001LQCOIS           234           3.68               66               28.21
+B004WTHCO2           234           3.68               66               28.21
+B0033HPPIY           104           3.58               29               27.88
+B007OXJKF2           104           3.58               29               27.88
+B003YBLF2E           122           3.30               34               27.87
+B001BOVE54           108           3.78               30               27.78
+B0083T6HC0           227           3.61               63               27.75
+B00012182G           127           3.58               35               27.56
+B0009YUEG2           109           3.63               30               27.52
+B002HFPW6I           143           3.66               39               27.27
+B001942GAI           118           3.63               32               27.12
+B001ULH7P4           118           3.63               32               27.12
+B001ULOTKU           118           3.63               32               27.12
+B000VK4K3W           107           3.74               29               27.10
+B000VK6TKO           107           3.74               29               27.10
+B000VK8HJ0           107           3.74               29               27.10
+B001397WV2           107           3.74               29               27.10
+B001397WYY           107           3.74               29               27.10
+B00139C3P2           107           3.74               29               27.10
+B001PMC3O8           107           3.74               29               27.10
+B001PMDYV4           107           3.74               29               27.10
+B001PMDYXW           107           3.74               29               27.10
+B000YSQ9GC           171           3.78               46               26.90
+B000YSS7EO           171           3.78               46               26.90
+B000YSTGGW           171           3.78               46               26.90
+B005K4Q1YA           542           3.82              141               26.01
+B005K4Q34S           542           3.82              141               26.01
+B005K4Q37A           542           3.82              141               26.01
+B005K4Q4LK           542           3.82              141               26.01
+B0081XIA1E           131           3.55               34               25.95
+B0081XIAOQ           131           3.55               34               25.95
+B0081XIASW           131           3.55               34               25.95
+B0081XIAUK           131           3.55               34               25.95
+B008I1XPKA           151           3.72               39               25.83
+B00866AM2G           148           3.66               38               25.68
+B004U49QU2           293           3.33               75               25.60
+B004U43ZO0           261           3.25               66               25.29
+B001KUSLGY           129           3.78               32               24.81
+B001LXYA5Q           101           3.73               25               24.75
+B0039556K2           172           3.89               42               24.42
+B00395570G           172           3.89               42               24.42
+B00395DVQS           172           3.89               42               24.42
+B0078Y6CN0           172           3.89               42               24.42
+B0078Y6OX8           172           3.89               42               24.42
+B00817GPWQ           172           3.89               42               24.42
+B008GRIB0A           172           3.89               42               24.42
+B005A1LJ04           244           3.35               59               24.18
+B005CUU23S           166           3.51               40               24.10
+B005CUU25G           166           3.51               40               24.10
+B005GBIXZM           166           3.51               40               24.10
+B005GYULZY           166           3.51               40               24.10
+B008O3G25W           166           3.51               40               24.10
+B008O3G2GG           166           3.51               40               24.10
+B008O3G2K2           166           3.51               40               24.10
+B000EQT4MA           126           3.83               30               23.81
+B000EQT574           126           3.83               30               23.81
+B000EQT9MK           126           3.83               30               23.81
+B000EQVAFY           126           3.83               30               23.81
+B000EQX57K           126           3.83               30               23.81
+B000EQYQBO           126           3.83               30               23.81
+B000EQYW0E           126           3.83               30               23.81
+B001BLXRPC           126           3.83               30               23.81
+B001BM01BE           126           3.83               30               23.81
+B001BM3C0Q           126           3.83               30               23.81
+B001BM3C4M           126           3.83               30               23.81
+B001BM4NAE           126           3.83               30               23.81
+B001BM4RC8           126           3.83               30               23.81
+B0032B0BD0           126           3.83               30               23.81
+B001189I3A           110           3.62               26               23.64
+B002PI82P0           111           3.67               26               23.42
+B005HGAV8I           247           3.77               57               23.08
+B0009XSXZM           113           3.76               26               23.01
+B0002E2GQU           118           3.73               27               22.88
+B005SPQENY           188           3.48               43               22.87
+B000CQBZQK           119           3.97               27               22.69
+B000CQC0B4           119           3.97               27               22.69
+B000CQG8B2           119           3.97               27               22.69
+B000CQG8M6           119           3.97               27               22.69
+B000CQID7E           119           3.97               27               22.69
+B000CQIDJM           119           3.97               27               22.69
+B000UUWECC           311           3.73               70               22.51
+B004E4CCSQ           280           3.48               63               22.50
+B004YV80OE           292           3.44               65               22.26
+B0008IT4OM           154           3.94               34               22.08
+B001SIRU42           105           3.75               23               21.90
+B001SITWC0           105           3.75               23               21.90
+B001SITXH4           105           3.75               23               21.90
+B001SITYJ6           105           3.75               23               21.90
+B001SIXXWU           105           3.75               23               21.90
+B001SIY3EC           105           3.75               23               21.90
+B001SIY3O2           105           3.75               23               21.90
+B001SIY414           105           3.75               23               21.90
+B001SIY5NQ           105           3.75               23               21.90
+B002OFUBJO           105           3.75               23               21.90
+B002OFUC8O           105           3.75               23               21.90
+B002OFZM8O           105           3.75               23               21.90
+B002OFZMPW           105           3.75               23               21.90
+B002OG1NUO           105           3.75               23               21.90
+B004X3VRLG           169           3.58               37               21.89
+B001EQ55ZO           224           3.54               49               21.88
+B006MONQMC           491           3.38              106               21.59
+B003Z6ZGZU           251           3.97               54               21.51
+B007PA32L2           251           3.97               54               21.51
+B004ZIER34           330           3.48               70               21.21
+B007RTR898           104           3.55               22               21.15
+B004E4HUMY           218           3.50               46               21.10
+B000FI4O90           190           3.89               40               21.05
+B005MWAM72           114           3.69               24               21.05
+B007POT6RM           114           3.69               24               21.05
+B002AQ0OS0           158           3.91               33               20.89
+B006BXV1H6           126           3.66               26               20.63
+
+
+=================================================================
+QUERY 6
+=================================================================
+
+ ReviewYear  TotalReviews  PositiveReviews  NeutralReviews  NegativeReviews
+       1999             6                6               0                0
+       2000            32               29               0                3
+       2001            13                8               1                4
+       2002            73               70               0                3
+       2003           132              112               8               12
+       2004           561              485              18               58
+       2005          1335             1140              53              142
+       2006          6671             5460             428              783
+       2007         22300            18810            1326             2164
+       2008         34163            28450            2171             3542
+       2009         55326            45068            3762             6496
+       2010         85884            67319            6248            12317
+       2011        163299           125340           13022            24937
+       2012        198659           151480           15603            31576
+
+
+=================================================================
+QUERY 7
+=================================================================
+
+ ProductId  TotalReviews  PositiveReviews  NeutralReviews  NegativeReviews  AverageRating
+B007JFMH8M           913              841              56               16           4.58
+B0026RQTGE           632              572              21               39           4.59
+B002QWHJOU           632              572              21               39           4.59
+B002QWP89S           632              572              21               39           4.59
+B002QWP8H0           632              572              21               39           4.59
+B003B3OOPA           623              585              25               13           4.74
+B001EO5Q64           567              539              15               13           4.75
+B000VK8AVK           564              459              46               59           4.31
+B0013NUGDE           564              459              46               59           4.31
+B001RVFEP2           564              459              46               59           4.31
+B001RVFERK           564              459              46               59           4.31
+B0026KNQSA           564              459              46               59           4.31
+B0026KPDG8           564              459              46               59           4.31
+B006HYLW32           564              459              46               59           4.31
+B007M832YY           564              459              46               59           4.31
+B007M83302           564              459              46               59           4.31
+B000KV61FC           556              288             101              167           3.41
+B000KV7ZGQ           556              288             101              167           3.41
+B000NMJWZO           542              527               9                6           4.88
+B000UBD88A           542              451              37               54           4.34
