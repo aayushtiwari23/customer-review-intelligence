@@ -1,4 +1,4 @@
-@"
+
 # Customer Review Intelligence System
 
 End-to-end NLP, SQL, and Machine Learning analytics platform built on the **Amazon Fine Food Reviews** dataset (568,454 historical reviews, 1999-2012).
